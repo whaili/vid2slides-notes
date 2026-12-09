@@ -1,20 +1,20 @@
 [
   {
-    "video_id": "7695229607330483491",
-    "title": "深度学习课程内容串联与学习路径",
-    "platform": "douyin",
-    "canonical_url": "https://www.douyin.com/video/7695229607330483491",
-    "original_count": 44,
-    "curated_count": 26,
-    "updated_at": "2026-12-09"
-  },
-  {
     "video_id": "7715484215546063731",
     "title": "大模型训练全过程及其基本原理",
     "platform": "douyin",
     "canonical_url": "https://www.douyin.com/video/7715484215546063731",
     "original_count": 121,
     "curated_count": 52,
+    "updated_at": "2026-12-09"
+  },
+  {
+    "video_id": "7695229607330483491",
+    "title": "深度学习课程内容串联与学习路径",
+    "platform": "douyin",
+    "canonical_url": "https://www.douyin.com/video/7695229607330483491",
+    "original_count": 44,
+    "curated_count": 26,
     "updated_at": "2026-12-09"
   }
 ]
