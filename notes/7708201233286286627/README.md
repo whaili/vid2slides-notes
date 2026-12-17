@@ -1,6 +1,6 @@
 [← 返回总目录](../../README.md)
 
-# 第三章 nano-vllm 源码解读 以约 1200 行的极简推理引擎 nano-vllm 为主线，逐模块读懂连续批处理、PagedAttention、FlashAttention、张量并行与 CUDA Graph 在真实代码里的组织方式
+# nano-vllm 源码解读
 
 - **来源平台**：douyin
 - **原视频链接**：https://www.douyin.com/video/7708201233286286627
