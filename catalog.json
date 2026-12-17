@@ -1,5 +1,14 @@
 [
   {
+    "video_id": "7708201233286286627",
+    "title": "第三章 nano-vllm 源码解读 以约 1200 行的极简推理引擎 nano-vllm 为主线，逐模块读懂连续批处理、PagedAttention、FlashAttention、张量并行与 CUDA Graph 在真实代码里的组织方式",
+    "platform": "douyin",
+    "canonical_url": "https://www.douyin.com/video/7708201233286286627",
+    "original_count": 94,
+    "curated_count": 40,
+    "updated_at": "2026-12-17"
+  },
+  {
     "video_id": "7695229607330483491",
     "title": "深度学习课程内容串联与学习路径",
     "platform": "douyin",
@@ -16,14 +25,5 @@
     "original_count": 121,
     "curated_count": 52,
     "updated_at": "2026-12-17"
-  },
-  {
-    "video_id": "7708201233286286627",
-    "title": "第三章 nano-vllm 源码解读 以约 1200 行的极简推理引擎 nano-vllm 为主线，逐模块读懂连续批处理、PagedAttention、FlashAttention、张量并行与 CUDA Graph 在真实代码里的组织方式",
-    "platform": "douyin",
-    "canonical_url": "https://www.douyin.com/video/7708201233286286627",
-    "original_count": 94,
-    "curated_count": 40,
-    "updated_at": "2026-12-16"
   }
 ]
