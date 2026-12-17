@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md)
+[← 返回总目录](https://github.com/whaili/vid2slides-notes/blob/main/README.md)
 
 # 大模型训练全过程及其基本原理
 
@@ -353,4 +353,4 @@
 
 ---
 
-[← 返回总目录](../../README.md)
+[← 返回总目录](https://github.com/whaili/vid2slides-notes/blob/main/README.md)
