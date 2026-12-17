@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md)
+[← 返回总目录](https://github.com/whaili/vid2slides-notes/blob/main/README.md)
 
 # 深度学习课程内容串联与学习路径
 
@@ -197,4 +197,4 @@
 
 ---
 
-[← 返回总目录](../../README.md)
+[← 返回总目录](https://github.com/whaili/vid2slides-notes/blob/main/README.md)
