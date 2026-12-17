@@ -1,4 +1,4 @@
-[← 返回总目录](../../README.md)
+[← 返回总目录](https://github.com/whaili/vid2slides-notes/blob/main/README.md)
 
 # nano-vllm 源码解读
 
@@ -284,4 +284,4 @@
 
 ---
 
-[← 返回总目录](../../README.md)
+[← 返回总目录](https://github.com/whaili/vid2slides-notes/blob/main/README.md)

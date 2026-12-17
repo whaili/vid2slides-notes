@@ -1,5 +1,14 @@
 [
   {
+    "video_id": "7708201233286286627",
+    "title": "nano-vllm 源码解读",
+    "platform": "douyin",
+    "canonical_url": "https://www.douyin.com/video/7708201233286286627",
+    "original_count": 94,
+    "curated_count": 40,
+    "updated_at": "2026-12-17"
+  },
+  {
     "video_id": "7695229607330483491",
     "title": "深度学习课程内容串联与学习路径",
     "platform": "douyin",
@@ -15,15 +24,6 @@
     "canonical_url": "https://www.douyin.com/video/7715484215546063731",
     "original_count": 121,
     "curated_count": 52,
-    "updated_at": "2026-12-17"
-  },
-  {
-    "video_id": "7708201233286286627",
-    "title": "nano-vllm 源码解读",
-    "platform": "douyin",
-    "canonical_url": "https://www.douyin.com/video/7708201233286286627",
-    "original_count": 94,
-    "curated_count": 40,
     "updated_at": "2026-12-17"
   }
 ]
